@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.git
+.gitignore
+data/app_state.db
+README.md
+*.log
+.venv/
+venv/
